@@ -1,0 +1,39 @@
+---
+---
+
+@import "minima";
+
+body {
+  background-color: #000000 !important;
+  color: #00ff00 !important;
+}
+
+h1, h2, h3, h4 {
+  color: #00ff00 !important;
+}
+
+a {
+  color: #00ff41 !important;
+}
+
+a:hover {
+  color: #ffffff !important;
+}strong, b {
+  color: #ffffff !important;
+  font-weight: bold !important;
+}
+
+.site-header, .site-footer {
+  background-color: #000000 !important;
+  border-color: #00ff00 !important;
+}
+
+code {
+  background-color: #111111 !important;
+  color: #00ff00 !important;
+}
+
+pre {
+  background-color: #111111 !important;
+  border: 1px solid #00ff00 !important;
+}
