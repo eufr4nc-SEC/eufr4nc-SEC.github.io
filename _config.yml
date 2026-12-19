@@ -1,6 +1,11 @@
 theme: jekyll-theme-hacker
-title: eufr4nc-sec
+title: eufranc-sec
 description: Cybersecurity research, tools, CTFs, and security write-ups by eufr4nc-sec.
 show_downloads: true
-google_analytics:
-markdown: kramdown
+
+google_site_verification: "RCdtbXGWOlisl0-kdZwDVj_WqYRhz5u6Y6zxQ4M7qi4"
+
+url: "https://eufr4ncsec.github.io"
+
+plugins:
+  - jekyll-sitemap
